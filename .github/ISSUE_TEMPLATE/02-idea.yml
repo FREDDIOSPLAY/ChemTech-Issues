@@ -1,0 +1,22 @@
+name: Feature request / Предложить идею
+description: Suggest a feature or balance change. Предложить механику или изменение баланса.
+title: "[Idea] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea / Твоя идея
+      description: What should change in ChemTech? Что стоит добавить или изменить в ChemTech?
+    validations:
+      required: true
+  - type: textarea
+    id: gameplay
+    attributes:
+      label: Gameplay example / Пример из игры
+      description: How would players use it? Как игроки будут этим пользоваться?
+  - type: textarea
+    id: balance
+    attributes:
+      label: Progression and balance / Развитие и баланс
+      description: Where would it fit in the technology tree? На каком этапе игры это пригодится?
