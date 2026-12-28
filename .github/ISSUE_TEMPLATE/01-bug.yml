@@ -1,0 +1,64 @@
+name: Bug report / Сообщить об ошибке
+description: Report a crash or a gameplay problem. Сообщить о вылете или ошибке в игре.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "English or Russian is welcome. Можно писать по-русски. Reports are public. Сообщения видны всем."
+  - type: input
+    id: chemtech
+    attributes:
+      label: ChemTech version / Версия ChemTech
+      placeholder: "0.1.0-alpha"
+    validations:
+      required: true
+  - type: input
+    id: minecraft
+    attributes:
+      label: Minecraft version / Версия Minecraft
+      placeholder: "1.21.1"
+    validations:
+      required: true
+  - type: input
+    id: neoforge
+    attributes:
+      label: NeoForge version / Версия NeoForge
+      placeholder: "21.1.267"
+    validations:
+      required: true
+  - type: dropdown
+    id: environment
+    attributes:
+      label: Where did this happen? / Где возникла ошибка?
+      options:
+        - Singleplayer / Одиночная игра
+        - Multiplayer / Сетевая игра
+        - Startup / При запуске
+        - Other / Другое
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened? / Что произошло?
+      description: Include what you expected. Опиши также, чего ты ожидал.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce / Как повторить ошибку
+      description: If unsure, describe your last actions. Если причина неизвестна, опиши последние действия.
+    validations:
+      required: true
+  - type: textarea
+    id: extras
+    attributes:
+      label: Other mods and modpack / Другие моды и сборка
+      description: Include Create and JEI versions if installed. Укажи версии Create и JEI, если они установлены.
+  - type: textarea
+    id: files
+    attributes:
+      label: Screenshots and logs / Скриншоты и логи
+      description: Remove private data and tokens first. Удали личные данные и токены перед загрузкой.
